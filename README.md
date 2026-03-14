@@ -58,7 +58,7 @@ A modern, responsive web application for personal expense management with AI-pow
 ### Prerequisites
 
 - **Node.js** 20 or higher
-- **Backend API** running (see [Backend README](../Expense_Tracker_Backend/README.md))
+- **Backend API** running (see [Backend README](https://github.com/Ankushkumar021/Expense_Tracker_Backend))
 
 ### Setup
 
